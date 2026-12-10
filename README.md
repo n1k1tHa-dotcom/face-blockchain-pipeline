@@ -1,6 +1,6 @@
 # Face ID → Web Search → Blockchain Verification
 
-**HH Goa 2026 Shortlisting Task 3** — a pipeline that takes a face scan as input,
+a pipeline that takes a face scan as input,
 finds a matching post on the web / social media, and anchors the discovered data
 on a blockchain to create a tamper-evident, re-verifiable record.
 
